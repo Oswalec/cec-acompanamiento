@@ -338,11 +338,17 @@ export default function Home() {
               >
                 Soy Oswaldo. Me formé en Ingeniería Civil en la <em className="text-salvia">UNI.</em>
               </h2>
-              <p className="mt-5 max-w-xl text-hueso/80">
-                Llevé los mismos cursos que tú, en una de las universidades más
-                exigentes del Perú. Sé en qué parte se traba casi todo el mundo y
-                cómo salir de ahí.
-              </p>
+              <div className="mt-5 max-w-xl space-y-4 text-hueso/80">
+                <p>
+                  Llevé los mismos cursos que tú, en una de las universidades más
+                  exigentes del Perú. Sé en qué parte se traba casi todo el mundo y
+                  cómo salir de ahí.
+                </p>
+                <p>
+                  Por eso enseño Cálculo como me habría gustado que me lo enseñen,
+                  sin dejarte solo antes del examen.
+                </p>
+              </div>
               <dl className="mt-8 grid max-w-xl grid-cols-2 gap-6 border-t border-border pt-6">
                 <div>
                   <dt className="sr-only">Ingreso</dt>
