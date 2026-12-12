@@ -327,11 +327,8 @@ export default function Home() {
                   className="h-auto w-full"
                 />
               </div>
-              <p className="absolute -bottom-4 left-4 rounded-full bg-botella px-4 py-2 text-sm font-semibold text-[#F4F2EC]">
-                Ingeniería Civil · UNI
-              </p>
             </Reveal>
-            <Reveal delay={0.06} className="pt-4 md:pt-0">
+            <Reveal delay={0.06}>
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-salvia">
                 Quién te enseña
               </p>
@@ -341,18 +338,11 @@ export default function Home() {
               >
                 Soy Oswaldo. Me formé en Ingeniería Civil en la <em className="text-salvia">UNI.</em>
               </h2>
-              <div className="mt-5 max-w-xl space-y-4 text-hueso/80">
-                <p>
-                  Llevé los mismos cursos que tú, en una de las universidades más
-                  exigentes del Perú. Sé en qué parte se traba casi todo el mundo y
-                  cómo salir de ahí.
-                </p>
-                <p>
-                  Por eso enseño Cálculo como me habría gustado que me lo enseñen:
-                  paso a paso, con tus propios ejercicios y sin dejarte solo antes
-                  del examen.
-                </p>
-              </div>
+              <p className="mt-5 max-w-xl text-hueso/80">
+                Llevé los mismos cursos que tú, en una de las universidades más
+                exigentes del Perú. Sé en qué parte se traba casi todo el mundo y
+                cómo salir de ahí.
+              </p>
               <dl className="mt-8 grid max-w-xl grid-cols-2 gap-6 border-t border-border pt-6">
                 <div>
                   <dt className="sr-only">Ingreso</dt>
