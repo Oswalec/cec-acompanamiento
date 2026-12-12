@@ -353,6 +353,18 @@ export default function Home() {
                   del examen.
                 </p>
               </div>
+              <dl className="mt-8 grid max-w-xl grid-cols-2 gap-6 border-t border-border pt-6">
+                <div>
+                  <dt className="sr-only">Ingreso</dt>
+                  <dd className="font-heading text-4xl font-medium text-salvia sm:text-5xl">1.<sup className="text-[0.55em]">er</sup> puesto</dd>
+                  <dd className="mt-2 text-sm text-hueso/75">de ingreso en mi facultad, Ingeniería Civil de la UNI.</dd>
+                </div>
+                <div>
+                  <dt className="sr-only">Egreso</dt>
+                  <dd className="font-heading text-4xl font-medium text-salvia sm:text-5xl">Top 3</dd>
+                  <dd className="mt-2 text-sm text-hueso/75">Egresé entre los tres primeros puestos.</dd>
+                </div>
+              </dl>
             </Reveal>
           </div>
         </section>
