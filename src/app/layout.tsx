@@ -19,7 +19,7 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   title: "CEC | Tu primera victoria inicia aquí",
   description:
-    "Acompañamiento de Cálculo para universitarios: clases en vivo cada jueves, sesiones grabadas tipo 1 a 1 y resolución de tus propios ejercicios. Empieces de cero o ya hayas jalado.",
+    "Acompañamiento de Cálculo para universitarios: sesiones en vivo cada jueves, sesiones grabadas tipo 1 a 1 y resolución de tus propios ejercicios. Empieces de cero o ya hayas jalado.",
   openGraph: {
     title: "CEC | Tu primera victoria inicia aquí",
     description:

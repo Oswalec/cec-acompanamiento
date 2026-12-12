@@ -62,7 +62,7 @@ const incluye = [
       "Te explico como si estuvieras sentado frente a mí. Las pausas, las repites y vuelves a ellas antes del examen.",
   },
   {
-    titulo: "Clases en vivo todos los jueves",
+    titulo: "Sesiones en vivo todos los jueves",
     texto:
       "A las 9:00 p. m., hora de Perú. Preguntas en el momento y sales con la duda resuelta, no con una más.",
   },
@@ -220,7 +220,7 @@ export default function Home() {
                 </Reveal>
 
                 <Reveal delay={0.08} className="mt-8 rounded-lg border border-salvia/25 p-7">
-                  <p className="text-sm text-muted-foreground">Clase en vivo</p>
+                  <p className="text-sm text-muted-foreground">Sesión en vivo</p>
                   <p className="mt-1 font-heading text-3xl font-medium sm:text-4xl">
                     Jueves <span className="whitespace-nowrap italic text-salvia">9:00 p. m.</span>
                   </p>
@@ -269,7 +269,7 @@ export default function Home() {
               </h2>
               <div className="space-y-4 text-lead text-hueso/85">
                 <p>
-                  Yo pongo el método, las clases y mi tiempo para resolver tus
+                  Yo pongo el método, las sesiones y mi tiempo para resolver tus
                   ejercicios. Tú pones el compromiso: ver las sesiones, practicar y
                   mantenerme al tanto de cómo vas avanzando.
                 </p>
