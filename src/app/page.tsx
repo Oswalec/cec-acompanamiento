@@ -72,14 +72,9 @@ const incluye = [
       "Me envías tu ejercicio y por la noche te entrego la resolución paso a paso, para que puedas guiarte mejor. Tus ejercicios, no unos sacados de un libro.",
   },
   {
-    titulo: "Herramientas para lo que necesitas",
+    titulo: "Herramientas y aplicaciones para aprender más rápido",
     texto:
-      "Según tu curso y tu nivel, te doy justo lo que te falta para avanzar. Nada de material de relleno.",
-  },
-  {
-    titulo: "Aplicaciones para aprender más rápido",
-    texto:
-      "Apps que te ayudan a practicar y repasar en menos tiempo, para que lo que estudias se te quede.",
+      "Según tu curso y tu nivel, te doy justo lo que te falta y apps para practicar y repasar en menos tiempo. Nada de material de relleno.",
   },
 ];
 
@@ -156,7 +151,7 @@ export default function Home() {
               >
                 <BotonWhatsApp grande>Quiero mi acompañamiento</BotonWhatsApp>
                 <p className="text-sm text-muted-foreground">
-                  Escríbeme hoy. La oferta que te doy por WhatsApp vale solo por hoy.
+                  Te respondo yo, personalmente.
                 </p>
               </div>
             </div>
