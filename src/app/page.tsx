@@ -82,7 +82,7 @@ const pasos = [
   "Me escribes por WhatsApp con tu situación con Cálculo, en pocas palabras.",
   "Te llamo para conocer tu caso a fondo.",
   "Te digo cómo vamos a trabajar juntos. La oferta vale solo por ese día: las oportunidades se dan una sola vez.",
-  "Empiezas ese mismo día y aprovechas todo desde el primer momento.",
+  "Empiezas ese mismo día.",
 ];
 
 export default function Home() {
